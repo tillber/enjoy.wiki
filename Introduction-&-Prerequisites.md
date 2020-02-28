@@ -15,7 +15,8 @@ _NOTE: These are the prerequisites for this specific application, other tools ca
 * Spring Boot Framework 2.2.4.RELEASE
 * Thymeleaf, version 3.0.4
 * Maven, version 4.0.0
-* Java EE, version 1.8
+* Java, version 1.8
+* Eclipse EE IDE
 * PostgreSQL, version 11.6
 * SQL-Workbench, Build 125 (Java version 1.8.0_241)
 * JUnit 5 for mocked-container unit testing
