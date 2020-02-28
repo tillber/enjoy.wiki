@@ -5,8 +5,7 @@
 ## Wiki Content
 1. [Introduction & Prerequisites](https://github.com/tillber/madev-recruitment-application/wiki/Introduction-&-Prerequisites)
 2. [Setup](https://github.com/tillber/madev-recruitment-application/wiki/Setup)
-3. [Documentation](https://github.com/tillber/madev-recruitment-application/wiki/Documentation)
-4. [Screenshots](https://github.com/tillber/madev-recruitment-application/wiki/Screenshots)
+3. [Screenshots](https://github.com/tillber/madev-recruitment-application/wiki/Screenshots)
 
 ### Authors
 ##### Martin Tillberg, tillber@kth.se
