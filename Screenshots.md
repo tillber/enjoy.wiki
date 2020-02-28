@@ -1,8 +1,8 @@
 # Index/Login page
-![](https://imgur.com/az81n7Y)
+![](https://i.imgur.com/az81n7Y.png)
 # Register page
-![](https://imgur.com/1kstP9W)
+![](https://i.imgur.com/1kstP9W.png)
 # Applicant index
-![](https://imgur.com/6LnIIZM)
+![](https://i.imgur.com/6LnIIZM.png)
 # Recruiter index
-![](https://imgur.com/xStAMxQ)
+![](https://i.imgur.com/xStAMxQ.png)
