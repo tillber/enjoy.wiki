@@ -11,6 +11,7 @@ The following functionalities are implemented.
 
 ## Prerequisites
 _NOTE: These are the prerequisites for this specific application, other tools can be used if you know what you are doing. Those tools are NOT covered in this Wiki._
+* Windows 10 Operating system
 * Spring Boot Framework 2.2.4.RELEASE
 * Thymeleaf, version 3.0.4
 * Maven, version 4.0.0
