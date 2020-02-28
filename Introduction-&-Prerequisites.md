@@ -12,6 +12,7 @@ The following functionalities are implemented.
 ## Prerequisites
 _NOTE: These are the prerequisites for this specific application, other tools can be used if you know what you are doing. Those tools are NOT covered in this Wiki._
 * Spring Boot Framework 2.2.4.RELEASE
+* Thymeleaf, version 3.0.4
 * Maven, version 4.0.0
 * Java EE, version 1.8
 * PostgreSQL, version 11.6
@@ -86,12 +87,6 @@ _NOTE: These are the prerequisites for this specific application, other tools ca
 			<artifactId>thymeleaf-extras-springsecurity5</artifactId>
 			<version>3.0.4.RELEASE</version>
 		</dependency>
-		
-		<dependency>
-            <groupId>org.hibernate.javax.persistence</groupId>
-            <artifactId>hibernate-jpa-2.1-api</artifactId>
-            <version>1.0.0.Final</version>
-        </dependency>
 
 		<dependency>
 			<groupId>org.hibernate.javax.persistence</groupId>
