@@ -19,6 +19,8 @@ _NOTE: These are the prerequisites for this specific application, other tools ca
 * PostgreSQL, version 11.6
 * SQL-Workbench, Build 125 (Java version 1.8.0_241)
 * JUnit 5 for mocked-container unit testing
+* GitHub for version control
+* Heroku Cloud Platform for deployment
 
 ## Maven Dependencies (pom.xml)
 <?xml version="1.0" encoding="UTF-8"?>
