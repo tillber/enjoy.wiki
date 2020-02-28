@@ -10,13 +10,14 @@ The following functionalities are implemented.
 * Review and handle applications as a recruiter
 
 ## Prerequisites
-_NOTE: These are the prerequisites for this specific application, other tools can be used if the need exists. Those tools are NOT covered in this Wiki._
+_NOTE: These are the prerequisites for this specific application, other tools can be used if you know what you are doing. Those tools are NOT covered in this Wiki._
 * Spring Boot Framework 2.2.4.RELEASE
 * Maven, version 4.0.0
 * Java EE, version 1.8
 * PostgreSQL, version 11.6
+* JUnit 5 for mocked-container unit testing
 
-# Maven Dependencies (pom.xml)
+## Maven Dependencies (pom.xml)
 <?xml version="1.0" encoding="UTF-8"?>
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
 		 xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
