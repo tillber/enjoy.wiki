@@ -6,8 +6,8 @@ The following functionalities are implemented.
 
 * Login/Logout
 * Register a new user
-* Fill and send an application as an applicant
-* Review and handle applications as a recruiter
+* Fill and send an application as an applicant (Not fully implemented)
+* Review and handle applications as a recruiter (Not yet implemented)
 
 ## Prerequisites
 _NOTE: These are the prerequisites for this specific application, other tools can be used if you know what you are doing. Those tools are NOT covered in this Wiki._
